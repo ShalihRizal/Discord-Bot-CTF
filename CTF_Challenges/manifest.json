@@ -1,0 +1,182 @@
+[
+    {
+        "id": "web_01",
+        "title": "Hello World",
+        "category": "Web",
+        "points": 50,
+        "flag": "DIROI_CTF{welcome_to_the_web}",
+        "description": "Just a simple warm-up. Check the source code!",
+        "filename": "web_01.html"
+    },
+    {
+        "id": "web_02",
+        "title": "Cookie Monster",
+        "category": "Web",
+        "points": 100,
+        "flag": "DIROI_CTF{c00kies_are_delicious}",
+        "description": "I love cookies! Do you? Check your storage.",
+        "filename": "web_02.html"
+    },
+    {
+        "id": "web_03",
+        "title": "Robot Uprising",
+        "category": "Web",
+        "points": 150,
+        "flag": "DIROI_CTF{r0b0ts_txt_is_public}",
+        "description": "The robots are hiding something. Can you find it?",
+        "filename": "robots.txt"
+    },
+    {
+        "id": "web_04",
+        "title": "Inspector Gadget",
+        "category": "Web",
+        "points": 200,
+        "flag": "DIROI_CTF{inspect_element_master}",
+        "description": "Sometimes things are hidden in plain sight, but disabled.",
+        "filename": "web_04.html"
+    },
+    {
+        "id": "crypto_01",
+        "title": "Base Basics",
+        "category": "Crypto",
+        "points": 50,
+        "flag": "DIROI_CTF{base64_is_not_encryption}",
+        "description": "Can you decode this message?",
+        "filename": "crypto_01.txt"
+    },
+    {
+        "id": "crypto_02",
+        "title": "Caesar's Salad",
+        "category": "Crypto",
+        "points": 100,
+        "flag": "DIROI_CTF{rot13_is_classic}",
+        "description": "Et tu, Brute? The flag is rotated by 13.",
+        "filename": "crypto_02.txt"
+    },
+    {
+        "id": "crypto_03",
+        "title": "Hexed",
+        "category": "Crypto",
+        "points": 150,
+        "flag": "DIROI_CTF{hex_encoding_is_useful}",
+        "description": "This looks like a bunch of numbers and letters.",
+        "filename": "crypto_03.txt"
+    },
+    {
+        "id": "crypto_04",
+        "title": "XOR Magic",
+        "category": "Crypto",
+        "points": 250,
+        "flag": "DIROI_CTF{xor_is_reversible}",
+        "description": "The flag was XORed with a single byte key. Can you brute force it?",
+        "filename": "crypto_04.txt"
+    },
+    {
+        "id": "rev_01",
+        "title": "Python Snake",
+        "category": "Reverse",
+        "points": 100,
+        "flag": "DIROI_CTF{python_bytecode_is_readable}",
+        "description": "A simple Python script check. Read the code.",
+        "filename": "rev_01.py"
+    },
+    {
+        "id": "rev_02",
+        "title": "Java Jive",
+        "category": "Reverse",
+        "points": 200,
+        "flag": "DIROI_CTF{java_strings_are_visible}",
+        "description": "Decompile this class file or just run strings on it.",
+        "filename": "Rev02.class"
+    },
+    {
+        "id": "rev_03",
+        "title": "Assembly Basics",
+        "category": "Reverse",
+        "points": 300,
+        "flag": "DIROI_CTF{assembly_is_fun}",
+        "description": "What does this assembly snippet do?",
+        "filename": "rev_03.asm"
+    },
+    {
+        "id": "rev_04",
+        "title": "Obfuscated JS",
+        "category": "Reverse",
+        "points": 400,
+        "flag": "DIROI_CTF{deobfuscation_success}",
+        "description": "This JavaScript is a mess. Clean it up to find the flag.",
+        "filename": "rev_04.js"
+    },
+    {
+        "id": "forensics_01",
+        "title": "Exif Data",
+        "category": "Forensics",
+        "points": 100,
+        "flag": "DIROI_CTF{metadata_reveals_all}",
+        "description": "Photos contain more than just pixels.",
+        "filename": "forensics_01.jpg"
+    },
+    {
+        "id": "forensics_02",
+        "title": "Hidden Text",
+        "category": "Forensics",
+        "points": 150,
+        "flag": "DIROI_CTF{strings_command_is_powerful}",
+        "description": "There's text hidden inside this binary file.",
+        "filename": "forensics_02.bin"
+    },
+    {
+        "id": "forensics_03",
+        "title": "Zip Zap",
+        "category": "Forensics",
+        "points": 200,
+        "flag": "DIROI_CTF{zip_headers_are_cool}",
+        "description": "This file claims to be a PNG, but it won't open. Why?",
+        "filename": "forensics_03.png"
+    },
+    {
+        "id": "forensics_04",
+        "title": "Network Traffic",
+        "category": "Forensics",
+        "points": 300,
+        "flag": "DIROI_CTF{wireshark_packet_analysis}",
+        "description": "We captured some network traffic. Find the flag in the stream.",
+        "filename": "forensics_04.pcap"
+    },
+    {
+        "id": "steg_01",
+        "title": "Hidden in Plain Sight",
+        "category": "Steganography",
+        "points": 100,
+        "flag": "DIROI_CTF{steganography_is_cool}",
+        "description": "This image looks normal, but there's a secret message hidden inside. Can you find it? (Hint: Use a tool like stegsolve or zsteg)",
+        "filename": "steg_01.png"
+    },
+    {
+        "id": "logic_01",
+        "title": "Truth Table",
+        "category": "Logic",
+        "points": 150,
+        "flag": "DIROI_CTF{logic_gates_master}",
+        "description": "If A=1, B=0, and C=1, what is the output of (A AND B) OR (NOT C)? The flag is DIROI_CTF{output_value} (e.g., DIROI_CTF{0} or DIROI_CTF{1}). Wait, actually the flag is DIROI_CTF{logic_gates_master}.",
+        "filename": null
+    },
+    {
+        "id": "misc_01",
+        "title": "Sanity Check",
+        "category": "Misc",
+        "points": 10,
+        "flag": "DIROI_CTF{sanity_check_passed}",
+        "description": "Copy and paste the flag from the description. Free points!",
+        "filename": null
+    },
+    {
+        "id": "misc_02",
+        "title": "Base64ception",
+        "category": "Misc",
+        "points": 150,
+        "flag": "DIROI_CTF{layers_of_encoding}",
+        "description": "It's encoded multiple times. Keep going!",
+        "filename": "misc_02.txt"
+    }
+]

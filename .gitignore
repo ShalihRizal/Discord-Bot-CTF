@@ -1,0 +1,22 @@
+# Environment variables (contains bot token)
+.env
+
+# Node modules
+node_modules/
+
+# Data files (contains team info, challenges, etc.)
+data/
+
+# Log files
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
